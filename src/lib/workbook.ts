@@ -1,7 +1,7 @@
 // Workbook helpers: built-in BoQ preset, profile auto-selection and display formatting.
 import type { Cell, DuplicateMode, PairInfo, Profile, SheetLocator, SheetSpec, Summary } from './types';
 
-export const BOQ_PRESET_NAME = 'HPE configurator / BoQ';
+export const BOQ_PRESET_NAME = 'Configurator / BoQ';
 /** Key header synonyms, compared case- and whitespace-insensitively. */
 export const BOQ_KEYS = ['Product Number', 'Product #'];
 

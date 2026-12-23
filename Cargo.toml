@@ -4,6 +4,7 @@ members = ["crates/rift-core", "src-tauri"]
 
 [workspace.package]
 version = "0.1.0"
+license = "MIT"
 edition = "2021"
 authors = ["deroock"]
 rust-version = "1.92"

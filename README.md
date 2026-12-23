@@ -1,8 +1,10 @@
-# Roockrift (RIFT): Revision Inspector for Tables
+# Roockrift (RIFT) — Revision Inspector for Tables
 
 *See what changed.*
 
-Somebody sent you `BoQ_final_v3_REALLY_final.xlsx` and swears only "a couple of lines" moved. RIFT puts the old file next to the new one and shows every added, removed and edited row, even when the rows were shuffled around. It runs on your Mac, offline. Your spreadsheets never leave the machine.
+RIFT compares Excel and CSV files on your Mac and highlights changes even when rows move.
+
+Somebody sent you `BoQ_final_v3_REALLY_final.xlsx` and swears only "a couple of lines" moved. RIFT puts the old file next to the new one and shows every added, removed and edited row, even when the rows were shuffled around. It runs offline, so your spreadsheets never leave the machine.
 
 By **deroock** · Engine `rift-core` · macOS 13 or later on Apple Silicon (arm64)
 
@@ -58,7 +60,7 @@ Choose two `.xlsx` files and RIFT compares every sheet at once, with no setup. C
 - **Adjust** opens the sheet, header row, key and mapping screens for that pair. Compare then re-runs only that pair. **Duplicates** switches a pair between **Match occurrences** and **Sum by part** and re-runs only that pair.
 - **Sheet tabs** sit above the grid, with a change count per sheet and a workbook total. Switch with ⌃Tab / ⌃⇧Tab or ⌥⌘→ / ⌥⌘←, or with the arrow keys on a focused tab. F8 / ⇧F8 continue into the next or previous sheet with changes.
 - Each sheet shows its **Header fields** (metadata above the table) and a **Totals** strip with Before → After and the difference.
-- **Profiles**: **Save as profile** keeps the active pair's detected settings. A saved profile whose key and columns fit a pair is applied automatically. Otherwise the built-in, read-only **HPE configurator / BoQ** preset applies when both sides have a `Product Number` or `Product #` column: occurrence mode, whitespace-normalised keys, and tables that end at Total or Disclaimer rows.
+- **Profiles**: **Save as profile** keeps the active pair's detected settings. A saved profile whose key and columns fit a pair is applied automatically. Otherwise the built-in, read-only **Configurator / BoQ** preset applies when both sides have a `Product Number` or `Product #` column: occurrence mode, whitespace-normalised keys, and tables that end at Total or Disclaimer rows.
 - Exports cover every sheet pair, the detection info, header fields, totals and skipped sheets. **Visible rows only** applies the current filter to every sheet.
 
 ## Inspect and export
@@ -74,6 +76,10 @@ Choose two `.xlsx` files and RIFT compares every sheet at once, with no setup. C
 - Preferences are stored in `~/Library/Application Support/dev.deroock.roockrift/preferences.json`. They contain no file paths, recent files or table contents. If the file is corrupted, RIFT renames it to `preferences.json.corrupt`, starts with defaults and tells you why.
 
 ![About window](docs/screenshots/about.png)
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 deroock.
 
 ## Disclaimer
 
