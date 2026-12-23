@@ -1,0 +1,506 @@
+{
+ "summary": {
+  "added": 2,
+  "removed": 1,
+  "modified": 1,
+  "unchanged": 4,
+  "unresolvedGroups": 0,
+  "unresolvedSourceRows": 0,
+  "schemaChanges": 0,
+  "changedCells": 2
+ },
+ "schemaChanges": [],
+ "warnings": [],
+ "keyFields": [],
+ "fields": [],
+ "sources": [
+  {
+   "side": "Before",
+   "name": "config-before.xlsx",
+   "format": "xlsx",
+   "sheet": null,
+   "headerRow": 0
+  },
+  {
+   "side": "After",
+   "name": "config-after.xlsx",
+   "format": "xlsx",
+   "sheet": null,
+   "headerRow": 0
+  }
+ ],
+ "workbook": {
+  "pairs": [
+   {
+    "summary": {
+     "added": 2,
+     "removed": 1,
+     "modified": 1,
+     "unchanged": 1,
+     "unresolvedGroups": 0,
+     "unresolvedSourceRows": 0,
+     "schemaChanges": 0,
+     "changedCells": 2
+    },
+    "schemaChanges": [],
+    "warnings": [
+     {
+      "code": "xlsx-scope",
+      "message": "Formatting, charts, comments and styles are not compared."
+     }
+    ],
+    "keyFields": [
+     "Product Number"
+    ],
+    "fields": [
+     [
+      "Qty",
+      "Qty"
+     ],
+     [
+      "Description",
+      "Description"
+     ],
+     [
+      "Unit Price(IDR)",
+      "Unit Price(IDR)"
+     ],
+     [
+      "Extended Price(IDR)",
+      "Extended Price(IDR)"
+     ]
+    ],
+    "sources": [
+     {
+      "side": "Before",
+      "name": "config-before.xlsx",
+      "format": "xlsx",
+      "sheet": "1_server Alpha",
+      "headerRow": 10
+     },
+     {
+      "side": "After",
+      "name": "config-after.xlsx",
+      "format": "xlsx",
+      "sheet": "01_server Alpha",
+      "headerRow": 10
+     }
+    ],
+    "profile": {
+     "version": 1,
+     "name": "Detected",
+     "key": [
+      "Product Number"
+     ],
+     "columnMap": {
+      "Description": "Description",
+      "Extended Price(IDR)": "Extended Price(IDR)",
+      "Product Number": "Product Number",
+      "Qty": "Qty",
+      "Unit Price(IDR)": "Unit Price(IDR)"
+     },
+     "ignore": [],
+     "comparison": {
+      "trim": false,
+      "caseSensitive": true,
+      "numeric": {},
+      "formulaMode": "expression",
+      "duplicateMode": "occurrence"
+     }
+    },
+    "beforeHeaders": [
+     "Product Number",
+     "Qty",
+     "Description",
+     "Unit Price(IDR)",
+     "Extended Price(IDR)"
+    ],
+    "afterHeaders": [
+     "Product Number",
+     "Qty",
+     "Description",
+     "Unit Price(IDR)",
+     "Extended Price(IDR)"
+    ],
+    "beforeDetection": {
+     "headerRow": 10,
+     "startColumn": 1,
+     "keyColumn": 1,
+     "mode": "occurrence",
+     "confidence": 99,
+     "reasons": [
+      "Recognized key header",
+      "Key: Product Number"
+     ]
+    },
+    "afterDetection": {
+     "headerRow": 10,
+     "startColumn": 1,
+     "keyColumn": 1,
+     "mode": "occurrence",
+     "confidence": 99,
+     "reasons": [
+      "Recognized key header",
+      "Key: Product Number"
+     ]
+    },
+    "pairedBy": "name",
+    "headerFields": [
+     {
+      "field": "Icon Name",
+      "before": {
+       "type": "text",
+       "value": "1_server Alpha"
+      },
+      "after": {
+       "type": "text",
+       "value": "01_server Alpha"
+      },
+      "changed": true,
+      "delta": null
+     },
+     {
+      "field": "Icon ID",
+      "before": {
+       "type": "text",
+       "value": "I-01"
+      },
+      "after": {
+       "type": "text",
+       "value": "I-01"
+      },
+      "changed": false,
+      "delta": null
+     },
+     {
+      "field": "Hardware",
+      "before": {
+       "type": "number",
+       "value": "70"
+      },
+      "after": {
+       "type": "number",
+       "value": "90"
+      },
+      "changed": true,
+      "delta": "20"
+     },
+     {
+      "field": "Software",
+      "before": {
+       "type": "number",
+       "value": "0"
+      },
+      "after": {
+       "type": "number",
+       "value": "0"
+      },
+      "changed": false,
+      "delta": "0"
+     },
+     {
+      "field": "Support",
+      "before": {
+       "type": "number",
+       "value": "0"
+      },
+      "after": {
+       "type": "number",
+       "value": "0"
+      },
+      "changed": false,
+      "delta": "0"
+     },
+     {
+      "field": "Services",
+      "before": {
+       "type": "number",
+       "value": "0"
+      },
+      "after": {
+       "type": "number",
+       "value": "0"
+      },
+      "changed": false,
+      "delta": "0"
+     }
+    ],
+    "totals": [
+     {
+      "field": "Extended Price(IDR)",
+      "before": {
+       "type": "number",
+       "value": "70"
+      },
+      "after": {
+       "type": "number",
+       "value": "90"
+      },
+      "changed": true,
+      "delta": "20"
+     }
+    ]
+   },
+   {
+    "summary": {
+     "added": 0,
+     "removed": 0,
+     "modified": 0,
+     "unchanged": 3,
+     "unresolvedGroups": 0,
+     "unresolvedSourceRows": 0,
+     "schemaChanges": 0,
+     "changedCells": 0
+    },
+    "schemaChanges": [],
+    "warnings": [
+     {
+      "code": "xlsx-scope",
+      "message": "Formatting, charts, comments and styles are not compared."
+     }
+    ],
+    "keyFields": [
+     "Product Number"
+    ],
+    "fields": [
+     [
+      "Qty",
+      "Qty"
+     ],
+     [
+      "Description",
+      "Description"
+     ],
+     [
+      "Unit Price(IDR)",
+      "Unit Price(IDR)"
+     ],
+     [
+      "Extended Price(IDR)",
+      "Extended Price(IDR)"
+     ]
+    ],
+    "sources": [
+     {
+      "side": "Before",
+      "name": "config-before.xlsx",
+      "format": "xlsx",
+      "sheet": "2_Server Beta",
+      "headerRow": 10
+     },
+     {
+      "side": "After",
+      "name": "config-after.xlsx",
+      "format": "xlsx",
+      "sheet": "2_Server Beta",
+      "headerRow": 10
+     }
+    ],
+    "profile": {
+     "version": 1,
+     "name": "Detected",
+     "key": [
+      "Product Number"
+     ],
+     "columnMap": {
+      "Description": "Description",
+      "Extended Price(IDR)": "Extended Price(IDR)",
+      "Product Number": "Product Number",
+      "Qty": "Qty",
+      "Unit Price(IDR)": "Unit Price(IDR)"
+     },
+     "ignore": [],
+     "comparison": {
+      "trim": false,
+      "caseSensitive": true,
+      "numeric": {},
+      "formulaMode": "expression",
+      "duplicateMode": "occurrence"
+     }
+    },
+    "beforeHeaders": [
+     "Product Number",
+     "Qty",
+     "Description",
+     "Unit Price(IDR)",
+     "Extended Price(IDR)"
+    ],
+    "afterHeaders": [
+     "Product Number",
+     "Qty",
+     "Description",
+     "Unit Price(IDR)",
+     "Extended Price(IDR)"
+    ],
+    "beforeDetection": {
+     "headerRow": 10,
+     "startColumn": 1,
+     "keyColumn": 1,
+     "mode": "occurrence",
+     "confidence": 99,
+     "reasons": [
+      "Recognized key header",
+      "Key: Product Number"
+     ]
+    },
+    "afterDetection": {
+     "headerRow": 10,
+     "startColumn": 1,
+     "keyColumn": 1,
+     "mode": "occurrence",
+     "confidence": 99,
+     "reasons": [
+      "Recognized key header",
+      "Key: Product Number"
+     ]
+    },
+    "pairedBy": "name",
+    "headerFields": [
+     {
+      "field": "Icon Name",
+      "before": {
+       "type": "text",
+       "value": "2_Server Beta"
+      },
+      "after": {
+       "type": "text",
+       "value": "2_Server Beta"
+      },
+      "changed": false,
+      "delta": null
+     },
+     {
+      "field": "Icon ID",
+      "before": {
+       "type": "text",
+       "value": "I-02"
+      },
+      "after": {
+       "type": "text",
+       "value": "I-02"
+      },
+      "changed": false,
+      "delta": null
+     },
+     {
+      "field": "Hardware",
+      "before": {
+       "type": "number",
+       "value": "70"
+      },
+      "after": {
+       "type": "number",
+       "value": "70"
+      },
+      "changed": false,
+      "delta": "0"
+     },
+     {
+      "field": "Software",
+      "before": {
+       "type": "number",
+       "value": "0"
+      },
+      "after": {
+       "type": "number",
+       "value": "0"
+      },
+      "changed": false,
+      "delta": "0"
+     },
+     {
+      "field": "Support",
+      "before": {
+       "type": "number",
+       "value": "0"
+      },
+      "after": {
+       "type": "number",
+       "value": "0"
+      },
+      "changed": false,
+      "delta": "0"
+     },
+     {
+      "field": "Services",
+      "before": {
+       "type": "number",
+       "value": "0"
+      },
+      "after": {
+       "type": "number",
+       "value": "0"
+      },
+      "changed": false,
+      "delta": "0"
+     }
+    ],
+    "totals": [
+     {
+      "field": "Extended Price(IDR)",
+      "before": {
+       "type": "number",
+       "value": "70"
+      },
+      "after": {
+       "type": "number",
+       "value": "70"
+      },
+      "changed": false,
+      "delta": "0"
+     }
+    ]
+   }
+  ],
+  "added": [],
+  "removed": [],
+  "skipped": [
+   {
+    "before": "Summary",
+    "after": "Summary",
+    "reason": "No comparable table or key found",
+    "headerFields": [
+     {
+      "field": "Prepared by",
+      "before": {
+       "type": "text",
+       "value": "Example"
+      },
+      "after": {
+       "type": "text",
+       "value": "Example"
+      },
+      "changed": false,
+      "delta": null
+     },
+     {
+      "field": "Export Date",
+      "before": {
+       "type": "text",
+       "value": "2026-02-01"
+      },
+      "after": {
+       "type": "text",
+       "value": "2026-02-02"
+      },
+      "changed": true,
+      "delta": null
+     },
+     {
+      "field": "Country",
+      "before": {
+       "type": "text",
+       "value": "Example"
+      },
+      "after": {
+       "type": "text",
+       "value": "Example"
+      },
+      "changed": false,
+      "delta": null
+     }
+    ]
+   }
+  ]
+ }
+}

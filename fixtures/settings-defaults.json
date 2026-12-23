@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "appearance": {
+    "theme": "system",
+    "highContrast": false,
+    "accent": "#0F766E",
+    "density": "compact",
+    "font": "system-ui",
+    "fontSizePx": 13,
+    "inspector": "right",
+    "splitPercent": 50,
+    "statusColors": {
+      "added": "#137239",
+      "removed": "#B91C1C",
+      "modified": "#A34A07",
+      "unresolved": "#7C3AED"
+    }
+  },
+  "shortcuts": {
+    "about": "Mod+Shift+A",
+    "export": "Mod+Shift+E",
+    "nextChange": "F8",
+    "palette": "Mod+K",
+    "previousChange": "Shift+F8",
+    "search": "Mod+F",
+    "settings": "Mod+,"
+  }
+}

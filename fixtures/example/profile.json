@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "Inventory by site",
+  "key": [
+    "Site",
+    "SKU"
+  ],
+  "columnMap": {
+    "Site": "Site",
+    "SKU": "SKU",
+    "Qty": "Quantity",
+    "UnitPrice": "UnitPrice",
+    "Note": "Note"
+  },
+  "ignore": [
+    "Note"
+  ],
+  "comparison": {
+    "trim": false,
+    "caseSensitive": true,
+    "numeric": {
+      "Qty": {
+        "decimalSeparator": ".",
+        "absoluteTolerance": "0"
+      },
+      "UnitPrice": {
+        "decimalSeparator": ".",
+        "absoluteTolerance": "0.01"
+      }
+    },
+    "formulaMode": "expression"
+  }
+}

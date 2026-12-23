@@ -1,0 +1,5 @@
+﻿Site;SKU;Qty;UnitPrice;Note
+A;001;2;10.00;"multi
+line"
+B;001;4;10.00;keep
+A;002;1;5.00;Grüße

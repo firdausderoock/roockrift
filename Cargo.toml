@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["crates/rift-core", "src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["deroock"]
+rust-version = "1.92"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+strip = true
+panic = "unwind"

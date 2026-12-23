@@ -1,0 +1,4 @@
+Site,SKU,Quantity,UnitPrice,Note
+B,001,4,10.005,new note
+A,003,2,15.00,new
+A,001,3,10.00,old

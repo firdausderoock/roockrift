@@ -1,0 +1,50 @@
+name: macOS arm64
+
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '26.15.0'
+          architecture: arm64
+          cache: npm
+      - name: Check native host and install Rust
+        run: |
+          test "$(uname -m)" = arm64
+          test "$(node -p process.arch)" = arm64
+          rustup toolchain install 1.100.1 --profile minimal --component rustfmt,clippy
+          echo 'RUSTUP_TOOLCHAIN=1.100.1' >> "$GITHUB_ENV"
+          rustc +1.100.1 -vV | grep -Fx 'host: aarch64-apple-darwin'
+      - name: Check and build frontend
+        run: |
+          npm ci
+          npm run check
+          npm run test -- --run
+          npm run build
+      - name: Check Rust workspace
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --workspace --all-targets --locked -- -D warnings
+          cargo test --workspace --locked
+      - name: Build local app and verify architecture
+        run: |
+          npm run tauri -- build --bundles app
+          exe=target/release/bundle/macos/Roockrift.app/Contents/MacOS/roockrift
+          file "$exe"
+          test "$(lipo -archs "$exe")" = arm64
+          # ditto keeps the bundle's symlinks and exec bits; a plain artifact upload drops them.
+          ditto -c -k --keepParent target/release/bundle/macos/Roockrift.app Roockrift-macos-arm64.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          path: Roockrift-macos-arm64.zip
+          archive: false
+          if-no-files-found: error

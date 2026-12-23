@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "added": 1,
+    "removed": 1,
+    "modified": 1,
+    "unchanged": 1,
+    "unresolvedGroups": 0,
+    "unresolvedSourceRows": 0,
+    "schemaChanges": 0,
+    "changedCells": 1
+  },
+  "rows": [
+    {
+      "key": [
+        "A",
+        "001"
+      ],
+      "status": "modified",
+      "beforeRow": 2,
+      "afterRow": 4,
+      "changes": [
+        {
+          "field": "Qty",
+          "before": "2",
+          "after": "3",
+          "beforeCell": "C2",
+          "afterCell": "C4"
+        }
+      ]
+    },
+    {
+      "key": [
+        "B",
+        "001"
+      ],
+      "status": "unchanged",
+      "beforeRow": 3,
+      "afterRow": 2,
+      "changes": []
+    },
+    {
+      "key": [
+        "A",
+        "002"
+      ],
+      "status": "removed",
+      "beforeRow": 4,
+      "afterRow": null,
+      "changes": []
+    },
+    {
+      "key": [
+        "A",
+        "003"
+      ],
+      "status": "added",
+      "beforeRow": null,
+      "afterRow": 3,
+      "changes": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "appearance": {
+    "theme": "system",
+    "accent": "#0F766E",
+    "density": "compact",
+    "font": "system-ui",
+    "fontSizePx": 13,
+    "inspector": "right",
+    "splitPercent": 50
+  },
+  "shortcuts": {
+    "nextChange": "F8",
+    "previousChange": "Shift+F8",
+    "search": "Mod+F",
+    "export": "Mod+Shift+E",
+    "settings": "Mod+,"
+  }
+}

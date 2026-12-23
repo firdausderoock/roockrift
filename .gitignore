@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+.DS_Store
+*.log
+/bench/
+
+# Local-only planning files (kept out of the pushed tree)
+/roockrift-brief.*
+/docs/development/
+/docs/qa/
+/.vitest/

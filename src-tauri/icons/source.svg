@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs><linearGradient id="bg" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#3B5753"/><stop offset="1" stop-color="#0E1918"/></linearGradient><clipPath id="cTop"><rect width="1024" height="492"/></clipPath>
+<clipPath id="cBot"><rect y="548" width="1024" height="476"/></clipPath>
+
+<filter id="lift" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="16"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="gW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#E4F1EE" stop-opacity=".8"/></linearGradient>
+<linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8AF7E6"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
+
+
+</defs><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/><g filter="url(#lift)"><g clip-path="url(#cTop)" fill="url(#gW)" transform="translate(-28 0)"><path fill-rule="evenodd" d="M296 240 H566 A166 166 0 0 1 610 566 L748 784 H612 L490 584 H424 V784 H296 Z M424 344 V480 H556 A68 68 0 0 0 556 344 Z"/></g><g clip-path="url(#cBot)" fill="url(#gW)" transform="translate(28 0)"><path fill-rule="evenodd" d="M296 240 H566 A166 166 0 0 1 610 566 L748 784 H612 L490 584 H424 V784 H296 Z M424 344 V480 H556 A68 68 0 0 0 556 344 Z"/></g><rect x="236" y="500" width="552" height="40" rx="20" fill="url(#gT)"/></g></svg>

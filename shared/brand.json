@@ -1,0 +1,11 @@
+{
+  "productName": "Roockrift",
+  "shortName": "RIFT",
+  "expansion": "Revision Inspector for Tables",
+  "author": "deroock",
+  "tagline": "See what changed.",
+  "pitch": "RIFT compares Excel and CSV files on your Mac and highlights changes even when rows move.",
+  "repository": "firdausderoock/roockrift",
+  "engine": "rift-core",
+  "identifier": "dev.deroock.roockrift"
+}
