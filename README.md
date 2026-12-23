@@ -1,14 +1,39 @@
-# Roockrift (RIFT) — Revision Inspector for Tables
+# Roockrift (RIFT): Revision Inspector for Tables
 
 *See what changed.*
 
-RIFT compares Excel and CSV files on your Mac and highlights changes even when rows move.
+Somebody sent you `BoQ_final_v3_REALLY_final.xlsx` and swears only "a couple of lines" moved. RIFT puts the old file next to the new one and shows every added, removed and edited row, even when the rows were shuffled around. It runs on your Mac, offline. Your spreadsheets never leave the machine.
 
-By **deroock** · Repository `firdausderoock/roockrift` · Engine `rift-core` · macOS on Apple Silicon (arm64)
+By **deroock** · Engine `rift-core` · macOS 13 or later on Apple Silicon (arm64)
 
-## Quick start on Apple Silicon
+![Start screen: choose a Before and an After file](docs/screenshots/start.png)
 
-Version 0.1.0 targets macOS 13 or later. Tested toolchain: Xcode Command Line Tools, Node.js 26.15.0 (arm64), npm 11.21.3, Rust and Cargo 1.100.1 (`aarch64-apple-darwin`). See [Mac setup and verification](docs/macos.md) for prerequisites and checks.
+![Review screen: added, removed and modified rows, with a renamed column detected](docs/screenshots/review.png)
+
+## Install
+
+> [!WARNING]
+> **Use at your own risk.** RIFT is a hobby project at version 0.1.0. It is ad-hoc signed, not notarized by Apple, and comes with no warranty or support. It only reads your files and never edits them, but check anything important against the originals before you rely on a result.
+
+1. Download `Roockrift-0.1.0-macos-arm64.zip` from [Releases](https://github.com/firdausderoock/roockrift/releases).
+2. Unzip it and drag **Roockrift.app** into **Applications**.
+3. Open it. macOS will refuse the first time, because Apple has not notarized the app. Go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to the Roockrift message, then confirm.
+
+   From Terminal, this does the same thing:
+
+   ```sh
+   xattr -dr com.apple.quarantine /Applications/Roockrift.app
+   ```
+
+4. Press **Try example** to see a comparison before you use your own files.
+
+To uninstall, drag Roockrift.app to the Bin and delete `~/Library/Application Support/dev.deroock.roockrift`.
+
+Intel Macs, Linux and Windows are not supported yet.
+
+## Build from source
+
+Tested toolchain: Xcode Command Line Tools, Node.js 26.15.0 (arm64), npm 11.21.3, Rust and Cargo 1.100.1 (`aarch64-apple-darwin`). See [Mac setup and verification](docs/macos.md) for prerequisites and checks.
 
 ```sh
 npm ci
@@ -17,7 +42,7 @@ npm run tauri -- dev
 
 Choose **Try example**. RIFT matches `Site` and `SKU` in [two inventory files](fixtures/example). `A / 001` changes from 2 to 3 units. `B / 001` moves but stays unchanged: the profile ignores `Note` and allows a price difference of 0.01. `A / 002` disappears and `A / 003` appears. Enable **Unchanged** to see all four rows.
 
-Stop development with Control+C. Run `npm run tauri -- build --bundles app`, then open `target/release/bundle/macos/Roockrift.app` in Finder. Building needs dependencies; comparing files does not require a server.
+Stop development with Control+C. Run `npm run tauri -- build --bundles app`, then open `target/release/bundle/macos/Roockrift.app` in Finder. Comparing files does not need a server or a network connection.
 
 ## Scope and limits
 
@@ -47,3 +72,10 @@ Choose two `.xlsx` files and RIFT compares every sheet at once, with no setup. C
 - **Shortcuts**: focus a shortcut, press Return, then press the new keys. RIFT refuses duplicates and standard macOS keys (⌘C, ⌘V, ⌘X, ⌘A, ⌘Z, ⇧⌘Z, ⌘Q, ⌘W, ⌘H, ⌥⌘H, ⌘M, ⌃⌘F and Escape). The menu bar uses the same bindings.
 - **Profiles**: on Match rules, name the rules and choose Save profile. Pick a saved profile to reuse it. Saving under the same name replaces it. Settings › Profiles exports, imports and deletes profiles as versioned JSON. RIFT rejects unknown profile versions. If a profile's key columns are missing from the chosen files, it shows the error and keeps Compare disabled.
 - Preferences are stored in `~/Library/Application Support/dev.deroock.roockrift/preferences.json`. They contain no file paths, recent files or table contents. If the file is corrupted, RIFT renames it to `preferences.json.corrupt`, starts with defaults and tells you why.
+
+![About window](docs/screenshots/about.png)
+
+## Disclaimer
+
+Roockrift is provided as is, without warranty of any kind. You use it at your own risk. The author is not responsible for decisions made from its output or for any loss of data. Product and company names mentioned in this project belong to their owners; RIFT is not affiliated with or endorsed by them.
+
